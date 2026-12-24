@@ -4,7 +4,7 @@ import { GithubIcon, LinkedinIcon, LeetCodeIcon } from '@/components/ui/Icons';
 import ResumeDownload from '@/components/ui/ResumeDownload';
 import { profile } from '@/data/profile';
 
-const CURRENT_YEAR = 2026;
+
 
 export default function Footer() {
   return (
@@ -21,7 +21,7 @@ export default function Footer() {
 
           {/* Copyright */}
           <p className="text-xs text-gray-500 text-center">
-            © {CURRENT_YEAR} Vinay Kumar. Built with Next.js &amp; Tailwind CSS.
+            © 2024 Vinay Kumar. Built with Next.js &amp; Tailwind CSS.
           </p>
 
           {/* Social links & Centralized Resume */}
